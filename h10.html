@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>harjutus 10</title>
+</head>
+<body>
+    <h1>õpilase reg.vorm</h1>
+    <form action="#">
+        <fieldset>
+            <legend>Isikuandmed</legend>
+        <label for="nimi">Eesnimi</label><br>
+        <input type="text" id="nimi" name="eesnimi" maxlength="30" placeholder="nt jüri" required><br>
+        <br>
+        <label for="nimi">Perenimi</label><br>
+        <input type="text" id="pnimi" name="pnimi" maxlength="30" placeholder="nt jüri" required><br>
+        <br>
+        <label for="kp">Sünnikuupäev</label><br>
+        <input type="date" id="kp" min="1950-01-01" max="2025-12-31" required value="1980-01-01">
+        <br>
+        <br>
+        <label for="sugu">Sugu</label><br>
+        <input type="radio" id="sugu" name="sugu">Mees
+        <input type="radio" id="sugu" name="sugu">Naine
+        <input type="radio" id="sugu" name="sugu">Muu
+       </fieldset>
+       <fieldset>
+            <legend>Muu info</legend>
+            <label for="huvi">Huvialad</label><br>
+            <input type="checkbox" id="huvi" name="joon"> Joonistamine
+            <input type="checkbox" id="huvi" name="laul"> Laulmine
+            <input type="checkbox" id="huvi" name="tants"> Tantsimine
+            <br>
+            <br>
+            <label for="varv">Eelistatud teemavärv</label><br>
+            <input type="color" id="varv" name="varv">
+            <br>
+            <label for="dok">Dokumendid (pdf või pilt)</label><br>
+            <input type="file" name="dok" id="dok" accept=".jpg,.png,.pdf">
+
+
+
+       </fieldset>
+       
+       
+       
+       
+
+        <br>
+        <input type="submit" name="saada" value="Saada">
+        <input type="reset" name="tühjenda" value="Tühjenda väljad">
+    </form>
+</body>
+</html>
